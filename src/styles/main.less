@@ -1,0 +1,61 @@
+@fontePrincipal: 'roboto',sans-serif;
+@fonteTitulo: 'lobster',cursive;
+@corDoTexto: rgb(158, 26, 26);
+@corDeFundo: rgb(248, 177, 90);
+@corDoBotao: rgba(209, 33, 10, 0.486);
+@corDoBotaoTexto: #251d11;
+
+
+body{
+    background-color: @corDeFundo;
+    font-family: @fontePrincipal;
+    color:@corDoTexto;
+}
+h1{
+    font-family: @fonteTitulo;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 3em;
+}
+
+main{
+    max-width: 960px;
+    width: 100% ;
+    margin: 0 auto;
+    font-size: 2em;
+    text-align: center;
+}
+
+button{
+    padding: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.3em;
+    margin-top: 16px;
+    border-radius: 8px;
+    background-color:@corDoBotao;
+    color: @corDoBotaoTexto;
+    font-family: @fontePrincipal;
+}
+
+input{
+    display: block;
+    margin: 16px auto 0;
+    font-size: 2em;
+    max-width: 120px;
+    border: none;
+    background-color: transparent;
+    color: #fdd5b5;
+    border-bottom:6px solid @corDoTexto;
+}
+.resultado{
+    padding: 16px;
+    margin-top: 120px;
+    border: 8px dotted @corDoTexto;
+    display: none;
+    span{ 
+        font-weight: bold;
+        font-size: 3em;
+        display: block;
+    }
+}
